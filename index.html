@@ -1,513 +1,267 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Innspiro - Más de 30 años inspirando creatividad</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Conócenos - Innspiro</title>
+    <link rel="stylesheet" href="style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap"
       rel="stylesheet"
     />
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              cream: "#f8f4ef",
-              purple: "#c2479a",
-              "purple-dark": "#a03580",
-              "purple-light": "#d86bb5",
-              orange: "#f4a261",
-              "text-dark": "#2c2c2c",
-              "text-medium": "#5a5a5a",
-            },
-            fontFamily: {
-              sans: ["Poppins", "sans-serif"],
-              serif: ["Playfair Display", "serif"],
-            },
-          },
-        },
-      };
-    </script>
-    <style>
-      .fade-in {
-        opacity: 0;
-        transform: translateY(40px);
-        transition: opacity 0.8s ease, transform 0.8s ease;
-      }
-      .fade-in.visible {
-        opacity: 1;
-        transform: translateY(0);
-      }
-      .main-header {
-        transform: translateY(-100%);
-        transition: transform 0.4s ease;
-      }
-      .main-header.visible {
-        transform: translateY(0);
-      }
-      .scroll-to-top-btn {
-        opacity: 0;
-        visibility: hidden;
-        transform: translateY(20px);
-        transition: opacity 0.4s ease, visibility 0.4s ease,
-          transform 0.4s ease;
-      }
-      .scroll-to-top-btn.visible {
-        opacity: 1;
-        visibility: visible;
-        transform: translateY(0);
-      }
-    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
-  <body class="bg-cream text-text-dark font-sans leading-relaxed">
-    <div
-      class="progress-bar fixed top-0 left-0 h-1 bg-purple z-50 w-0"
-    ></div>
-
-    <header
-      class="main-header sticky top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-md z-40 flex justify-between items-center px-10 py-4"
-    >
-      <div class="logo-container">
-        <h1 class="text-3xl font-light text-text-dark">
-          innspiro<span class="text-purple text-4xl">.</span>
-        </h1>
-      </div>
-      <nav class="hidden md:flex space-x-8">
-        <a href="#origins" class="text-text-medium hover:text-purple transition"
-          >Orígenes</a
-        >
-        <a
-          href="#evolution"
-          class="text-text-medium hover:text-purple transition"
-          >Evolución</a
-        >
-        <a
-          href="#digitalization"
-          class="text-text-medium hover:text-purple transition"
-          >Digitalización</a
-        >
-        <a href="#today" class="text-text-medium hover:text-purple transition"
-          >Hoy y Mañana</a
-        >
+  <body>
+    <header class="header" id="header">
+      <nav class="container nav">
+        <a href="#hero" class="nav-logo">
+          <img
+            src="images/logo innspiro.png"
+            alt="Innspiro Logo"
+            class="nav-logo-icon"
+          />
+        </a>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#timeline" class="nav-link">Nuestra Historia</a>
+          <a href="#team" class="nav-link">Equipo</a>
+          <a href="#gallery" class="nav-link">Galería</a>
+          <a href="#" class="nav-link cta-button">Contacto</a>
+        </div>
+        <div class="nav-toggle" id="nav-toggle">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </div>
       </nav>
     </header>
 
-    <main class="container mx-auto px-6 py-12">
-      <section class="hero text-center mb-24 fade-in">
-        <div class="relative inline-block">
-          <img
-            src="/images/building.png"
-            alt="Edificio Innspiro"
-            class="hero-image rounded-2xl shadow-2xl max-w-4xl w-full"
-          />
-        </div>
-        <h1 class="text-5xl font-serif text-purple mt-12 mb-4">
-          Innspiro: Tejiendo Historias Creativas
-        </h1>
-        <p class="text-xl text-text-medium max-w-3xl mx-auto">
-          Más de 30 años de pasión, innovación y compromiso con la creatividad y
-          el medio ambiente.
-        </p>
-      </section>
-
-      <div
-        class="grid md:grid-cols-2 gap-12 mb-24 items-start"
-      >
-        <div
-          class="side-card bg-white p-8 rounded-2xl shadow-lg fade-in"
-        >
-          <div class="flex items-center mb-6">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              class="h-12 w-12 text-purple"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01"
-              />
-            </svg>
-            <h3 class="text-2xl font-bold text-purple ml-4">
-              Compromiso y Sostenibilidad
-            </h3>
-          </div>
-          <div class="space-y-6">
-            <div class="commitment-item">
-              <span
-                class="year inline-block bg-purple text-white px-4 py-1 rounded-full text-sm font-semibold"
-                >2006</span
-              >
-              <span class="label font-semibold ml-2">Geotermia</span>
-              <p class="text-text-medium mt-1">
-                Instalamos un sistema de calefacción sostenible con energía
-                geotérmica.
-              </p>
-            </div>
-            <div class="commitment-item">
-              <span
-                class="year inline-block bg-purple text-white px-4 py-1 rounded-full text-sm font-semibold"
-                >2022</span
-              >
-              <span class="label font-semibold ml-2">Energía solar</span>
-              <p class="text-text-medium mt-1">
-                Instalamos placas solares para reducir aún más nuestro impacto
-                ambiental.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div
-          class="side-card bg-white p-8 rounded-2xl shadow-lg fade-in"
-        >
-          <div class="flex items-center mb-6">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              class="h-12 w-12 text-purple"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-              />
-            </svg>
-            <h3 class="text-2xl font-bold text-purple ml-4">
-              La Gente Detrás de la Magia
-            </h3>
-          </div>
-          <p class="text-text-medium">
-            Desde el casi principio hay un equipo apasionado que hace posible
-            todo lo que hacemos. Cada persona trabaja cada día para que lo
-            puedas ofrecer a tus clientes lo mejor.
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content container">
+          <h1>Más de 30 años inspirando creatividad</h1>
+          <p>
+            En Innspiro no solo vendemos materiales, creamos experiencias.
+            Nuestra historia es la de una empresa familiar que ha evolucionado
+            adaptándose a cada cambio del mercado con pasión, innovación y
+            compromiso.
           </p>
         </div>
-      </div>
+      </section>
 
-      <div id="origins" class="timeline-section pt-16 mb-24">
-        <h2 class="section-title text-4xl font-serif text-center text-purple mb-16">
-          <span class="text-purple-light">✱</span> Los Orígenes
-          <span class="text-purple-light">✱</span>
-        </h2>
-        <div
-          class="timeline-content relative border-l-4 border-purple-light pl-12"
-        >
-          <div class="timeline-item mb-12 fade-in">
-            <div
-              class="absolute -left-4 top-2 w-8 h-8 bg-orange rounded-full border-4 border-white"
-            ></div>
-            <span
-              class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-              >1980</span
-            >
-            <h4 class="text-xl font-semibold my-2">Los orígenes</h4>
-            <p class="text-text-medium">
-              Una empresa con una pequeña empresa familiar dedicada a fabricar
-              artículos de madera que conquistaba el mercado artesano.
-            </p>
+      <section class="section container" id="timeline">
+        <h2 class="section-title">Nuestra Historia</h2>
+        <div class="timeline">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-image">
+              <img src="images/paquet.png" alt="Misión inicial de la empresa" />
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Los Orígenes</h3>
+              <div class="timeline-event">
+                <span class="fecha-destacada">1980</span>
+                <p>
+                  <strong>Inicios familiares:</strong> Una pequeña empresa
+                  familiar fabrica y exporta artículos de madera a España y
+                  Francia.
+                </p>
+              </div>
+              <div class="timeline-event">
+                <span class="fecha-destacada">1985</span>
+                <p>
+                  <strong>Crisis y reinvención:</strong> Una fuerte crisis
+                  económica provoca el cierre, pero siembra la semilla de una
+                  nueva visión.
+                </p>
+              </div>
+              <div class="timeline-event">
+                <span class="fecha-destacada">1992</span>
+                <p>
+                  <strong>Nace Fontorpin S.L.:</strong> Toni y Jordi Fontserè
+                  fundan la empresa, sentando las bases de lo que hoy es
+                  Innspiro.
+                </p>
+              </div>
+            </div>
           </div>
-          <div class="timeline-item mb-12 fade-in">
-            <div
-              class="absolute -left-4 top-2 w-8 h-8 bg-orange rounded-full border-4 border-white"
-            ></div>
-            <span
-              class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-              >1985</span
-            >
-            <h4 class="text-xl font-semibold my-2">Crisis y cierre</h4>
-            <p class="text-text-medium">
-              Una fuerte crisis económica provoca el cierre de la empresa. Pero
-              de esta etapa nace una nueva visión: convertirse en distribuidores
-              del diseño de reinventarse.
-            </p>
+
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-image">
+              <img
+                src="images/cajas innspiro.jpg"
+                alt="Innspiro en la actualidad"
+              />
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Evolución y Crecimiento</h3>
+              <div class="timeline-event">
+                <span class="fecha-destacada">2001</span>
+                <p>
+                  <strong>Nuevas líneas de producto:</strong> Apostamos por la
+                  creciente demanda de materiales para manualidades, importando
+                  y distribuyendo productos con gran éxito.
+                </p>
+              </div>
+              <div class="timeline-event">
+                <span class="fecha-destacada">2012</span>
+                <p>
+                  <strong>Nace Innspiro:</strong> Creamos nuestra marca propia
+                  con un diseño cuidado y lanzamos nuestra primera tienda online
+                  B2B.
+                </p>
+              </div>
+              <div class="timeline-event">
+                <span class="fecha-destacada">2020</span>
+                <p>
+                  <strong>Explosión digital:</strong> La pandemia acelera
+                  nuestra transformación digital, mejorando logística y equipo
+                  para un servicio online de excelencia.
+                </p>
+              </div>
+            </div>
           </div>
-          <div class="timeline-item mb-12 fade-in">
-            <div
-              class="absolute -left-4 top-2 w-8 h-8 bg-orange rounded-full border-4 border-white"
-            ></div>
-            <span
-              class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-              >1992</span
-            >
-            <h4 class="text-xl font-semibold my-2">Nace Fontpinit S.L.</h4>
-            <p class="text-text-medium">
-              Pere y Judit Fontpinit, una joven pareja familiar, fundan
-              Fontpinit (Fontpinit S.L.). Aunque a primera vista parece un
-              negocio de comercialización y una gama de productos artesanales,
-              es el comienzo de lo que hoy es Innspiro.
-            </p>
-          </div>
-          <div
-            class="timeline-item highlight-item bg-purple/10 p-6 rounded-lg border-l-4 border-purple fade-in"
-          >
-            <div
-              class="absolute -left-4 top-2 w-8 h-8 bg-purple rounded-full border-4 border-white"
-            ></div>
-            <span
-              class="timeline-year text-sm font-bold text-purple bg-purple/20 px-3 py-1 rounded-full"
-              >1995</span
-            >
-            <h4 class="text-xl font-semibold my-2">Misión inicial</h4>
-            <p class="text-text-medium">
-              Seguir el espíritu familiar con una apuesta renovada: productos
-              bien seleccionados, modelos de distribución ágiles y una visión
-              comercial orientada al crecimiento.
-            </p>
+
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-image">
+              <img src="images/geotermia.png" alt="Instalación de geotermia" />
+            </div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Compromiso y Sostenibilidad</h3>
+              <div class="timeline-event">
+                <span class="fecha-destacada">2006</span>
+                <p>
+                  <strong>Geotermia:</strong> Instalamos un sistema de
+                  calefacción sostenible con energía geotérmica.
+                </p>
+              </div>
+              <div class="timeline-event">
+                <span class="fecha-destacada">2022</span>
+                <p>
+                  <strong>Energía solar:</strong> Añadimos placas solares para
+                  reducir aún más nuestro impacto ambiental.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div id="evolution" class="timeline-section pt-16 mb-24">
-        <h2 class="section-title text-4xl font-serif text-center text-purple mb-16">
-          <span class="text-purple-light">✱</span> Evolución y Crecimiento
-          <span class="text-purple-light">✱</span>
-        </h2>
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-          <div class="timeline-items-column space-y-8">
-            <div class="timeline-item fade-in">
-              <span
-                class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-                >2000</span
-              >
-              <h4 class="text-xl font-semibold my-2">Primer gran impulso</h4>
-              <p class="text-text-medium">
-                Fontpinit consolida su primera nave logística. España, Portugal
-                y algo de Francia son los primeros mercados clave.
-              </p>
+      <section class="team" id="team">
+        <div class="container">
+          <h2 class="section-title">La Gente Detrás de la Magia</h2>
+          <p class="section-subtitle">
+            Detrás de cada pedido hay un equipo apasionado por la creatividad.
+            Expertos en logística, diseño y producto, trabajamos cada día para
+            que tú puedas ofrecer a tus clientes lo mejor.
+          </p>
+          <div class="team-grid">
+            <div class="team-image-wrapper animate-on-scroll">
+              <img src="images/nave.png" alt="El equipo de Innspiro" />
             </div>
-            <div class="timeline-item fade-in">
-              <span
-                class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-                >2005</span
-              >
-              <h4 class="text-xl font-semibold my-2">
-                Segunda nave: seguimos creciendo
-              </h4>
-              <p class="text-text-medium">
-                Ampliamos instalaciones para gestionar y continuar el servicio.
-              </p>
-            </div>
-            <div class="timeline-item fade-in">
-              <span
-                class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-                >2012</span
-              >
-              <h4 class="text-xl font-semibold my-2">
-                Nace la marca INNSPIRO
-              </h4>
-              <p class="text-text-medium">
-                Creamos nuestra marca para identificar fuerte. INNSPIRO se
-                convierte en sinónimo de creatividad.
-              </p>
+            <div class="team-image-wrapper animate-on-scroll">
+              <img src="images/013241_s.jpg" alt="El equipo de Innspiro" />
             </div>
           </div>
-          <div class="timeline-image-column fade-in">
+        </div>
+      </section>
+
+      <section class="section container" id="gallery">
+        <h2 class="section-title">Galería de Productos</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/IMG_3335.jpg" alt="Producto 1" />
+            <div class="gallery-item-overlay">
+              <p>Creatividad sin límites</p>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
+            <img src="images/mockup_mobile.jpg" alt="Producto 2" />
+            <div class="gallery-item-overlay">
+              <p>Inspiración en tus manos</p>
+            </div>
+          </div>
+          <div class="gallery-item animate-on-scroll">
             <img
-              src="/images/product.png"
-              alt="Productos creativos"
-              class="rounded-2xl shadow-lg"
+              src="images/_DSC2553.jpg"
+              alt="Manos realizando una manualidad"
             />
-          </div>
-        </div>
-      </div>
-
-      <div id="digitalization" class="timeline-section pt-16 mb-24">
-        <h2 class="section-title text-4xl font-serif text-center text-purple mb-16">
-          <span class="text-purple-light">✱</span> Adaptación y Digitalización
-          <span class="text-purple-light">✱</span>
-        </h2>
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-          <div class="timeline-image-column fade-in md:order-last">
-            <img
-              src="/images/digitization.png"
-              alt="Digitalización"
-              class="rounded-2xl shadow-lg"
-            />
-          </div>
-          <div class="timeline-items-column space-y-8">
-            <div class="timeline-item fade-in">
-              <span
-                class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-                >2018</span
-              >
-              <h4 class="text-xl font-semibold my-2">Consolidación online</h4>
-              <p class="text-text-medium">
-                La venta digital es nuestro negocio. Apostamos por el marketing
-                digital y la automatización logística.
-              </p>
-            </div>
-            <div class="timeline-item fade-in">
-              <span
-                class="timeline-year text-sm font-bold text-orange bg-orange/20 px-3 py-1 rounded-full"
-                >2020</span
-              >
-              <h4 class="text-xl font-semibold my-2">
-                Expansión en Marketplace
-              </h4>
-              <p class="text-text-medium">
-                Damos el salto a los principales marketplaces europeos,
-                adaptamos nuestra estrategia omnicanal.
-              </p>
+            <div class="gallery-item-overlay">
+              <p>Materiales de calidad</p>
             </div>
           </div>
         </div>
-      </div>
-
-      <div id="today" class="timeline-section pt-16 mb-24">
-        <h2 class="section-title text-4xl font-serif text-center text-purple mb-16">
-          <span class="text-purple-light">✱</span> Hoy y Mañana
-          <span class="text-purple-light">✱</span>
-        </h2>
-        <div class="grid md:grid-cols-2 gap-12 mb-12">
-          <div class="today-column bg-white p-8 rounded-2xl shadow-lg fade-in">
-            <h3 class="text-2xl font-bold text-purple mb-4">Innspiro Hoy</h3>
-            <p class="text-text-medium">
-              Somos una empresa pequeña a escala europea pero referente en el
-              mercado español de tiendas creativas, manualidades, mercerías,
-              centros escolares y marketplaces.
-            </p>
-          </div>
-          <div class="today-column bg-white p-8 rounded-2xl shadow-lg fade-in">
-            <h3 class="text-2xl font-bold text-purple mb-4">
-              Nuestros Valores
-            </h3>
-            <p class="text-text-medium">
-              En Innspiro somos una empresa familiar que ha sabido evolucionar
-              con cada etapa del mercado.
-            </p>
-          </div>
-        </div>
-        <div class="future-content bg-white p-8 rounded-2xl shadow-lg fade-in">
-          <h3 class="text-2xl font-bold text-purple mb-6">Retos de Futuro</h3>
-          <ul class="grid md:grid-cols-2 gap-x-12 gap-y-4">
-            <li class="flex items-start">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-6 w-6 text-purple mr-3 mt-1 flex-shrink-0"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M13 10V3L4 14h7v7l9-11h-7z"
-                />
-              </svg>
-              <span class="text-text-medium"
-                >Ejercer nuestra marca propia tangible y sus marcas.</span
-              >
-            </li>
-            <li class="flex items-start">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-6 w-6 text-purple mr-3 mt-1 flex-shrink-0"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M13 10V3L4 14h7v7l9-11h-7z"
-                />
-              </svg>
-              <span class="text-text-medium"
-                >Expandirnos en Europa a través de marketplaces.</span
-              >
-            </li>
-            <li class="flex items-start">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-6 w-6 text-purple mr-3 mt-1 flex-shrink-0"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M13 10V3L4 14h7v7l9-11h-7z"
-                />
-              </svg>
-              <span class="text-text-medium"
-                >Crear nuevas líneas de producto.</span
-              >
-            </li>
-            <li class="flex items-start">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-6 w-6 text-purple mr-3 mt-1 flex-shrink-0"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M13 10V3L4 14h7v7l9-11h-7z"
-                />
-              </svg>
-              <span class="text-text-medium"
-                >Consolidar una experiencia digital B2B ágil.</span
-              >
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <section class="closing-section text-center fade-in py-24">
-        <div class="relative inline-block mb-8">
-          <img
-            src="/images/team.png"
-            alt="Equipo Innspiro"
-            class="rounded-full h-48 w-48 object-cover shadow-xl"
-          />
-        </div>
-        <p
-          class="closing-quote font-serif text-3xl text-text-dark max-w-3xl mx-auto"
-        >
-          "Y esto es solo el principio. Cada día es una oportunidad para crear,
-          innovar y conectar. Y eso es, para nosotros, lo que significa ser
-          Innspiro."
-        </p>
       </section>
     </main>
 
-    <button
-      class="scroll-to-top-btn fixed bottom-8 right-8 bg-purple text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center"
-      title="Go to top"
-    >
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-about">
+          <img
+            src="images/logo innspiro.png"
+            alt="Innspiro Logo"
+            class="footer-logo"
+          />
+          <p>Inspirando creatividad desde 1992.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <a href="#timeline">Nuestra Historia</a>
+          <a href="#team">Equipo</a>
+          <a href="#gallery">Galería</a>
+        </div>
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+          <!-- Placeholder social icons -->
+          <a href="#" aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="#" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Pinterest"
+            ><i class="fab fa-pinterest-p"></i
+          ></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Innspiro. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <a href="#hero" class="scroll-top" id="scroll-top">
       <svg
         xmlns="http://www.w3.org/2000/svg"
-        class="h-6 w-6"
-        fill="none"
+        width="24"
+        height="24"
         viewBox="0 0 24 24"
+        fill="none"
         stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
       >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M5 15l7-7 7 7"
-        />
+        <path d="M12 19V5M5 12l7-7 7 7" />
       </svg>
-    </button>
+    </a>
 
     <script src="script.js"></script>
   </body>
